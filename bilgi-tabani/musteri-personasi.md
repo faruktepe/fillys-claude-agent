@@ -1,0 +1,156 @@
+# FILLY'S MÜŞTERİ PERSONA DEFTERİ
+
+> **Sahip ajan:** `pazarlama-buyume`
+> **Durum:** AKTIF CALISMA — Rakip analizi araştırmasından beslendi
+> **Son güncelleme:** 2026-04-25
+> **Okuma notu:** Açmadan önce `bilgi-tabani/_okuma-notu.md` dosyasını oku.
+
+---
+
+## BU DOSYA NEDİR
+
+Filly's'in hedef müşterisi üzerine **yaşayan çalışma defteri**. Persona iskeleti + araştırma bulguları + test hipotezleri burada birikir. Hiçbir persona "doğru" değildir — sadece **o anki en iyi hipotezdir**. Pazar testleri veri getirdikçe güncellenir.
+
+**Etiketler:**
+- **[HİPOTEZ]** — test edilmemiş varsayım
+- **[TEST]** — şu an doğrulanmak üzere
+- **[KANIT VAR]** — veri/test sonucu destekliyor
+- **[ÇÜRÜTÜLDÜ]** — denendi, yanlış çıktı (silinmez, öğrenme olarak kalır)
+
+---
+
+## 1. PERSONA HARİTASI — MEVCUT HİPOTEZLER
+
+### Ana Persona: "Bilinçli Kahve Ritüelcisi" — [HİPOTEZ]
+
+Rakip analizi ve küresel pazar trendleri araştırmasından türetildi (2026-04-25).
+
+**Demografi:**
+- Yaş: 25-40
+- Şehir: İstanbul, Ankara, İzmir (büyükşehir odaklı)
+- Gelir: Orta-üst (aylık hane geliri 30.000 TL+)
+- Meslek: Yaratıcı sektörler, teknoloji, serbest meslek, eğitim, kurumsal beyaz yaka
+- Cinsiyet: Gender-neutral ağırlıklı, hafif kadın eğilimi (kahve kreması kategorisi genelinde)
+
+**Psikografi:**
+- "Clean label" hassasiyeti var — içerik listesi okuyan, şeker eklenmiş ürünlere bilinçli itiraz eden
+- Starbucks veya 3. dalga kahvehane müşterisi — kalite referansı yüksek
+- Evde barista deneyimi arayışında (Nespresso/Sage/Moka pot kullanan)
+- Yeni ürün denemekten keyif alan erken benimseyici
+- Sosyal medyada kahve içerikleri tüketen ve paylaşan
+
+**Günlük Rutin:**
+- Sabah kahve ritüeli var ve bu ritüele önem veriyor
+- Evden çalışma veya hibrit çalışma (kahve daha fazla evde tüketiliyor)
+- Market alışverişi: Migros Gurme, Macrocenter, Carrefour SA premium raf; online: Trendyol, Getir
+
+**Satın Alma Tetikleyicileri:**
+- Şekersiz/az kalorili alternatif arayışı (mevcut kapsül kremalarda aroma yok)
+- Instagram/TikTok'ta görsel kahve içerikleri
+- "Yeni tatlar" merakı — sınırlı edisyon refleksi güçlü
+- Arkadaş tavsiyesi / micro-influencer organik paylaşımı
+
+---
+
+### Sekunder Persona: "HoReCa / Ofis Tedarikçisi" — [HİPOTEZ]
+
+**Profil:**
+- B2B alıcı: Küçük kafe/bistro sahibi, ofis yöneticisi, butik otel
+- 30-50 yaş, kurumsal satın alma veya işletme sahibi
+- Toplu alım yapıyor (100'lük kutu formatı)
+- Kalite-maliyet dengesi arıyor ama tedarikçi değiştirmeye direnç var
+- Aroma çeşitliliği müşterisine sunmak için değerli
+
+**Not:** Bu persona'nın önemi şu an belirsiz. Satis-dagitim ajanıyla HoReCa kanalı netleştikçe güncellenecek.
+
+---
+
+### Engeller ve İtirazlar — [HİPOTEZ]
+
+1. **Fiyat algısı:** SEK 10'lu ~65-100 TL aralığında. Filly's aromalı/premium segment için 2-3x fiyat farkı gerekçelenmeli.
+2. **Alışkanlık direnci:** "Zaten SEK kullanıyorum, neden değiştireyim?" — aroma çeşitliliği ve şekersiz argümanı burada devreye girer.
+3. **Erişim:** Distribüsyon zayıfsa ürün bulunurken e-ticarete yönlendirme kritik.
+4. **Farkındalık sıfırdan başlıyor:** Filly's henüz bilinmez. İlk satın alma yüksek sürtüşmeli, örnekleme/deneme paketi stratejisi düşünülmeli.
+5. **"Ne işe yarar" karmaşası:** Kapsül sıvı aromalı krema kategorisi Türkiye'de net değil — kategori eğitimi gerekiyor.
+
+---
+
+## 2. ÖMER'İN İLK TARİFİ (referans)
+
+Başlangıç konuşmasında Ömer müşteri kitlesini şöyle tanımladı:
+- 15-55 yaş arası
+- Orta ve üst gelir
+- Sağlıklı + yeni nesil deneyim alanına meraklı
+
+**Bu ağız tadı bir başlangıç noktasıdır, persona değildir.** Araştırma iletişim odağını 25-40 yaratıcı sınıf olarak daraltmayı öneriyor — ancak bu henüz test edilmemiş hipotez.
+
+---
+
+## 3. ARAŞTIRMA KAYNAKLARI
+
+| Kaynak | Tarih | Bulgular |
+|---|---|---|
+| Trendyol / Hepsiburada ürün taraması | 2026-04-25 | Türkiye'de aromalı kapsül krema boşluğu doğrulandı. SEK ve Enka dominant. |
+| Future Market Insights — Coffee Creamer Market 2025-2035 | 2026-04-25 | Global pazar 2025'te 4.81 milyar USD, CAGR 5.95% |
+| BeverageDaily — Rise of Coffee Creamers 2026 | 2026-04-25 | ABD'de son 4 yılda CAGR 8.8%, "en hızlı büyüyen soğutmalı süt ürünü kategorisi" |
+| Starbucks 2025 Spring Launch duyurusu | 2026-04-25 | Sıfır şeker + oatmilk trendi güçleniyor, Starbucks sürücü |
+| Chobani / nutpods marka konumlaması araştırması | 2026-04-25 | Clean label 5-6 ingredienti ile viral büyüme |
+| Minor Figures UK pazar analizi | 2026-04-25 | Barista odaklı + sürdürülebilirlik = premium nişin iki sütunu |
+| Technavio Coffee Creamer Market 2025-2029 | 2026-04-25 | Aromalı segment %56.5 pazar payı taşıyor |
+
+---
+
+## 4. TEST HİPOTEZLERİ
+
+### Hipotez H-001: "Aromalı kapsül kremanın Türkiye'de rakipsiz nişi var"
+- Durum: [HİPOTEZ]
+- Test metodu: Trendyol arama hacmi analizi (SEO aracı bağlandığında), Instagram hashtag taraması
+- Sonuç: Henüz test edilmedi
+- Öğrenme: —
+
+### Hipotez H-002: "25-40 arası şehirli tüketici, doğru bir creative ile deneme satın alımı yapar"
+- Durum: [HİPOTEZ]
+- Test metodu: Küçük Meta reklam testi (5.000-8.000 TL bütçe, 3 farklı creative)
+- Sonuç: Henüz test edilmedi
+- Öğrenme: —
+
+### Hipotez H-003: "Şekersiz vurgu, ana diferansiasyon argümanıdır"
+- Durum: [HİPOTEZ]
+- Test metodu: A/B reklam testi — "aromalı" vs "şekersiz aromalı" mesajı
+- Sonuç: Henüz test edilmedi
+- Öğrenme: —
+
+---
+
+## 5. KANAL-PERSONA EŞLEŞTİRMESİ — [HİPOTEZ]
+
+| Kanal | Hedef Persona | Öncelik | Not |
+|---|---|---|---|
+| Instagram (Reels + Stories) | Ana persona: Bilinçli Kahve Ritüelcisi | Yüksek | Görsel kahve ritüeli içerikleri — discovery aşaması |
+| TikTok | Ana persona (alt segment: 20-30) | Orta | Hook: "Bilmediğin şey var" format — kategori eğitimi |
+| Meta Ads | Ana persona — retargeting + lookalike | Yüksek | İlk reklam testleri buradan |
+| Trendyol organik | Her iki persona | Yüksek | SEO optimizasyonu kritik — mevcut boşluk büyük |
+| Migros Gurme / Macrocenter | Ana persona | Orta-yüksek | Fiziksel keşif; raf yerleşimi önemli |
+| Getir / Hepsiburada | Ana persona | Orta | Hız alışkanlığı olan tüketici |
+| 3. dalga kafe (örnekleme) | Her iki persona | Uzun vadeli | HoReCa kanalıyla koordineli |
+
+---
+
+## 6. AÇIK SORULAR
+
+Ömer ile konuşarak netleşecek konular:
+- [ ] Ana persona'nın yaş ve gelir dilimi ne kadar dar tutulacak (iletişim odağı için)
+- [ ] Erkek / kadın dengesi — gender-neutral mı, hafif kadın mı
+- [ ] Aile satın alıcısı mı, bireysel tüketici mi birincil hedef
+- [ ] Kahve tüketim seviyesi (hobby-level mi, günlük rutin mi)
+- [ ] "Sağlıklı" vurgu ne ağırlıkta (kalori? şeker? temiz etiket?)
+
+---
+
+## 7. PERSONA KARAR ARŞİVİ
+
+(Ömer onayladıkça buraya taşınacak — henüz kayıt yok)
+
+---
+
+**Not ajana:** Bu dosya bir saha defteri. Hipotezler, testler, çürütmeler burada birikir. Her rakip analizi, her reklam testi yeni veri getirir — geldiğinde buraya yaz.
