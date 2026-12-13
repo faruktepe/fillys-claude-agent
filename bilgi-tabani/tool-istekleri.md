@@ -206,3 +206,45 @@ Ajanlar şu formatı kullanır:
 - **Tahmini fayda:** Rakip kampanya analizi süresi %70 azalır
 - **Ömer'in kararı:** 
 ```
+
+---
+
+## Yeni Kurulan Skill'ler (2026-12-13) — Otomatik Araştırma
+
+### Güvenlik Filtresini Geçenler (20.000+ yıldız, 6 ay içi commit, belgelenmiş)
+
+## [2026-12-13] Maestro + Tüm Ajanlar — obra/superpowers
+- **Durum:** KURULDU (2026-12-13)
+- **Kaynak:** https://github.com/obra/superpowers
+- **Yıldız:** ~337.000 ⭐ (güvenlik filtresini geçti)
+- **Son commit:** v7.1.0 (aktif geliştirme)
+- **Gerekçe:** Ajansal çalışma metodolojisi — görev planlaması, brainstorming, güvenli worktree, küçük hata düzeltme patikası
+- **Kullanım senaryosu:** Maestro + tüm Filly's ajanları için üretken yazılım metodolojisi
+- **Yol:** .claude/skills/superpowers
+- **Ömer'in kararı:** OTOMATİK KURULDU — güvenlik filtresi geçti
+
+## [2026-12-13] Finans/Marka/Pazarlama — anthropics/skills (resmi)
+- **Durum:** KURULDU (2026-12-13)
+- **Kaynak:** https://github.com/anthropics/skills
+- **Yıldız:** ~150.600 ⭐ (güvenlik filtresini geçti)
+- **Son commit:** 2026-10-21 (aktif Anthropic bakımı)
+- **Gerekçe:** Anthropic'in resmi skill koleksiyonu — pdf/docx/xlsx/pptx/brand-guidelines/canvas-design/web-artifacts-builder/skill-creator
+- **Alt skill'ler (Filly'e özel):**
+  - finans-hukuk → pdf, docx, xlsx, pptx
+  - marka-yaratici → brand-guidelines, canvas-design
+  - pazarlama-buyume → web-artifacts-builder
+  - skill-arastirma → skill-creator
+- **Yol:** .claude/skills/anthropics-skills
+- **Ömer'in kararı:** OTOMATİK KURULDU — güvenlik filtresi geçti
+
+### Güvenlik Filtresini GEÇEMEYEN Önceki BEKLEMEDE Skill'ler
+
+| Skill | Yıldız | Durum |
+|---|---|---|
+| context-mode (mksglu) | 10.100 ⭐ | ❌ < 20k — ELEME |
+| token-optimizer (alexgreensh) | 657 ⭐ | ❌ < 20k — ELEME |
+| ClaudeForge (alirezarezvani) | 354 ⭐ | ❌ < 20k — ELEME |
+| content-calendar (OpenClaudia) | Bilinmiyor | ❌ Doğrulanamadı — ELEME |
+| seo-geo-claude-skills (aaron-he-zhu) | Bilinmiyor | ❌ Doğrulanamadı — ELEME |
+| claude-legal-skill (evolsb) | Bilinmiyor | ❌ Doğrulanamadı — ELEME |
+

@@ -34,3 +34,27 @@ Her araştırma döngüsünden sonra skill-arastirma ajani bu dosyayı güncelle
 ---
 
 (yeni diyaloglar buraya eklenir)
+
+---
+
+## [2026-12-13] Araştırma #2 — Otomatik Rutin (3 günlük döngü)
+
+- **Tetikleyen:** Zamanlanmış görev (fillys-skill-arastirma rutini, 05:00 UTC)
+- **Önceki araştırma:** 2026-04-26 (~231 gün arayla ilk otomatik çalışma)
+- **Taranan kaynaklar:**
+  - github.com: claude code skill araması
+  - github.com/topics: anthropic agent skills
+  - dev.to / medium.com: 2026 yeni skill rehberleri
+  - composio.dev + firecrawl.dev: top skill listeleri
+  - trendshift.io: trending repos
+- **Güvenlik filtresi (20.000+ yıldız, 6 ay içi commit, belgelenmiş README):**
+  - Değerlendirilen: 10+ repo
+  - Filtreyi geçen: **2 repo**
+- **Kurulan skill'ler:**
+  1. `obra/superpowers` (~337k ⭐) → .claude/skills/superpowers → Maestro + tüm ajanlar
+  2. `anthropics/skills` (~150k ⭐) → .claude/skills/anthropics-skills → finans-hukuk, marka-yaratici, pazarlama-buyume, skill-arastirma
+- **Elenenler:** context-mode, token-optimizer, ClaudeForge, content-calendar, seo-geo-claude-skills, claude-legal-skill (20k yıldız eşiği veya doğrulama başarısızlığı)
+- **Agent dosyaları güncellendi:** finans-hukuk.md, marka-yaratici.md, pazarlama-buyume.md, skill-arastirma.md (KURULU SKİLL'LER bölümü eklendi)
+- **Telegram bildirimi:** ✅ gönderildi
+- **Sonraki araştırma tarihi:** 2026-12-16 (3 gün sonra, 05:00 UTC)
+

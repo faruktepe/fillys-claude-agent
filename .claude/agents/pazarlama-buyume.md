@@ -228,3 +228,11 @@ CLAUDE.md'deki token ekonomisi protokolü senin için de geçerli. Özellikle ş
 - Uzun tool sonuçlarını özetle, context'te tutma
 - Bir cevap 5 madde ile çözülüyorsa 15 madde yazma
 - Ömer'in daha önce kabul ettiği yaklaşımı tekrar tekrar onaylama
+
+## KURULU SKİLL'LER
+
+| Skill | Yol | Ne Yapar |
+|---|---|---|
+| web-artifacts-builder (Anthropic resmi) | .claude/skills/anthropics-skills/skills/web-artifacts-builder | Pazarlama landing page, web içerik yapısı |
+| superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi |
+

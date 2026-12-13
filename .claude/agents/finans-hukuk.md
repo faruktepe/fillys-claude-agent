@@ -253,3 +253,14 @@ CLAUDE.md'deki protokol geçerli. Özel olarak:
 - **Sözleşmeye imza** için hiçbir ajanın önerisini doğrudan kabul etme — avukat şart
 - **Mali yatırımcı** ile iletişimi sen tetikleme — hazırlık yap, Ömer yönetsin
 - **İkiyüzlü beyan** (ör. reklam ile ürün etiketi arasında farklı iddia) riski için uyarı ver
+
+## KURULU SKİLL'LER
+
+| Skill | Yol | Ne Yapar |
+|---|---|---|
+| pdf (Anthropic resmi) | .claude/skills/anthropics-skills/skills/pdf | PDF dosyalarını ayrıştırır, bölüm bazlı analiz eder — sözleşme, vergi formu, spec sheet |
+| docx (Anthropic resmi) | .claude/skills/anthropics-skills/skills/docx | DOCX dosyası oluşturur ve okur — sözleşme taslağı, iş planı |
+| xlsx (Anthropic resmi) | .claude/skills/anthropics-skills/skills/xlsx | Excel dosyası üretir — nakit akış tablosu, bütçe modeli |
+| pptx (Anthropic resmi) | .claude/skills/anthropics-skills/skills/pptx | PowerPoint üretir — yatırımcı sunumu |
+| superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi — görev planlaması, güvenli worktree |
+

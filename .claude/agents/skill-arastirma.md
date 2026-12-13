@@ -243,3 +243,11 @@ Ayda bir:
 - Anthropic'in resmi duyurularını tara
 - Skill ekosistemi büyüyor mu
 - Kurulu skill'lerin güncel versiyonlarını kontrol et
+
+## KURULU SKİLL'LER
+
+| Skill | Yol | Ne Yapar |
+|---|---|---|
+| skill-creator (Anthropic resmi) | .claude/skills/anthropics-skills/skills/skill-creator | Yeni SKILL.md dosyası oluşturur — Filly's özel skill yazımı için |
+| superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi ve framework |
+

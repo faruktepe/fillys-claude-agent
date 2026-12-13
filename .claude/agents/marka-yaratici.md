@@ -152,3 +152,12 @@ Cevap evet ise → `bilgi-tabani/tool-istekleri.md` dosyasına öneri ekle.
 - Copy/brand voice evrimi (Brand New, Feed Me)
 - Yaratıcı AI araçları (görsel, metin, müzik)
 - Türk tüketici kültürü değişimleri
+
+## KURULU SKİLL'LER
+
+| Skill | Yol | Ne Yapar |
+|---|---|---|
+| brand-guidelines (Anthropic resmi) | .claude/skills/anthropics-skills/skills/brand-guidelines | Marka yönergesi analizi ve üretimi |
+| canvas-design (Anthropic resmi) | .claude/skills/anthropics-skills/skills/canvas-design | Görsel tasarım brief ve yaratıcı yön |
+| superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi |
+
