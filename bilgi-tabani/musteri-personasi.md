@@ -154,3 +154,10 @@ Başlangıç konuşmasında Ömer müşteri kitlesini şöyle tanımladı:
 ---
 
 **Not ajana:** Bu dosya bir saha defteri. Hipotezler, testler, çürütmeler burada birikir. Her rakip analizi, her reklam testi yeni veri getirir — geldiğinde buraya yaz.
+
+---
+## [HAFTALIK GÜNCELLEME] 2026-12-14
+**Rakip hamlesi:** Sessiz hafta — Three Marks, Beanie, Pinch, Drinq'ten dikkat çeken hamle yok. Global: Liquid Death "2026'nın En İyi 25 İçecek Kampanyası"nda 1. sıraya girdi; Minor Figures "Dairy Disloyalty" kampanyasını sürdürüyor.
+**Platform trendi:** Instagram'da Nisan 2026'dan bu yana orijinal içerik algoritma avantajı alıyor (repurposed içerik ceza yiyor). TikTok'ta Aralık 2026 testi var ama büyük değişiklik yok. Kahve kreması + viral içecek tarifi (dirty soda, whipped Italian coffee) trendi TikTok/Instagram'da büyüyor.
+**Persona güncelleme:** Üretim değişikliği yok. "Evde kafe deneyimi" ve "zero-sugar + high-protein" segmenti ana persona ile örtüşüyor. [KANIT YÖNÜNDE] — global verilerle hipotez güçleniyor.
+**Filly's için fırsat:** "Kahve kreması + viral içecek tarifi" formatında özgün TikTok/Instagram içerikleri üret (dirty latte, whipped crema vb.). Türkiye'de D2C/e-ticaret kanalı hâlâ boş — büyük markalar raf oyununda, Filly's online'da öne geçebilir.
