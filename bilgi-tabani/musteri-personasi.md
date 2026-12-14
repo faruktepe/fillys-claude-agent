@@ -156,6 +156,27 @@ Başlangıç konuşmasında Ömer müşteri kitlesini şöyle tanımladı:
 **Not ajana:** Bu dosya bir saha defteri. Hipotezler, testler, çürütmeler burada birikir. Her rakip analizi, her reklam testi yeni veri getirir — geldiğinde buraya yaz.
 
 ---
+## HAFTALIK-GUNCELLEME — 2026-12-14
+
+### Rakip Hareketleri
+- **Oatly:** Q2 2026'da %15.2 büyümeyle $240.1M gelir; Nespresso iş birliğiyle ev bazlı iced coffee koleksiyonu (Haziran), Amsterdam'da dünyada ilk "Bike Thru" deneyim (Mayıs), "89% Projesi" ambalaj kampanyası (Eylül). Moda sektörüne de uzandı (Avavav/Milano).
+- **Minor Figures:** Ocak 2026'da hazır içme Oat Latte serisi; Mayıs 2026'da barista bag-in-box (2×5L) lansmanı — UberMilk onaylı ilk bitkisel ürün; yeni Hyper Oat işlevsel içecek serisi yolda. HoReCa odağı güçleniyor.
+- **Three Robins (Türkiye):** Büyük perakende zincirleriyle stratejik ortaklıklar kurarak Türkiye'deki yulaf sütü dağıtım ağını genişletiyor.
+- **Beanie (Türkiye):** Bu hafta kayda değer yeni hamle tespit edilmedi.
+- **Türkiye pazarı:** Oat milk kreması kategorisinde yeni yerli/yabancı lansman yok; pazar boşluğu korunuyor. Euromonitor Eylül 2026 raporu Türkiye bitkisel süt ambalaj pazarının büyüdüğünü doğruluyor.
+
+### Trend Gözlemleri
+- **Cold foam patlaması:** Global aramalarda Şubat 2026 zirvesiyle %114.5 YoY artış; Oatly barista-spesifik cold foam ürünü çıkardı — evde "coffee bar" deneyimi kalıcı trend haline geliyor.
+- **Aromalı kremaker hakimiyeti:** Pazar payının %61'i aromalı kremaker segmentine ait; sezonluk lezzetler (Peppermint Mocha, Pistachio Chocolate) viral döngüde.
+- **TikTok buzz ≠ satış:** Bitkisel süt kategorisinde TikTok ilgisi %99.4 arttı (Spate) ama NielsenIQ satış verisi %1.8 düştü — görünürlük yüksek, dönüşüm zayıf. Filly's için "nasıl içilir" kategori eğitimi kritik.
+- **Türkiye'de kahve tüketimi rekor:** Yıllık %15.6 büyüme (ICO), ev tüketimi en hızlı büyüyen segment; kahve kreması için uygun zemin. "Turkish latte" sosyal medyada yeni trend.
+- **Clean label rekabeti:** Bitkisel sütlerin %81'i 11+ içerik taşırken süt ürünlerinin %88'i 5'ten az — Filly's'in sade içerik listesi güçlü diferansiasyon silahı.
+
+### Önerilen Aksiyon
+- **Cold foam / dirty latte formatında içerik kampanyası:** Filly's kremasını "evde kafe deneyimi" temasıyla sunan TikTok/Instagram Reels içerikleri üret (dirty latte, whipped crema, foam latte). Görsel + pratik — ana persona ile birebir örtüşüyor.
+- **Clean label vurgusunu öne çek:** Rakip bitkisel markaların uzun içerik listelerine karşı Filly's'in sade formülünü sosyal medya ve raf mesajında kullan; "Ne koyduğumuzu biliyoruz" tonu hem güven yaratır hem kategoride ayrışır.
+
+---
 ## [HAFTALIK GÜNCELLEME] 2026-12-14
 **Rakip hamlesi:** Sessiz hafta — Three Marks, Beanie, Pinch, Drinq'ten dikkat çeken hamle yok. Global: Liquid Death "2026'nın En İyi 25 İçecek Kampanyası"nda 1. sıraya girdi; Minor Figures "Dairy Disloyalty" kampanyasını sürdürüyor.
 **Platform trendi:** Instagram'da Nisan 2026'dan bu yana orijinal içerik algoritma avantajı alıyor (repurposed içerik ceza yiyor). TikTok'ta Aralık 2026 testi var ama büyük değişiklik yok. Kahve kreması + viral içecek tarifi (dirty soda, whipped Italian coffee) trendi TikTok/Instagram'da büyüyor.
