@@ -37,6 +37,30 @@ Her araştırma döngüsünden sonra skill-arastirma ajani bu dosyayı güncelle
 
 ---
 
+## [2026-12-16] Araştırma #3 — Otomatik Rutin (3 günlük döngü)
+
+- **Tetikleyen:** Zamanlanmış görev (fillys-skill-arastirma rutini, 05:00 UTC)
+- **Önceki araştırma:** 2026-12-13 (3 gün önce — zamanında)
+- **Taranan kaynaklar:**
+  - github.com: claude code skill 2026 araması
+  - github.com/topics: claude-agents, claude-agent-sdk, claude-code-agents
+  - dev.to / medium.com: 2026 yeni skill rehberleri
+  - trendshift.io: trending repos
+  - reddit.com/r/ClaudeAI: topluluk tavsiyeleri
+- **Güvenlik filtresi (20.000+ yıldız, 6 ay içi commit, belgelenmiş README):**
+  - Değerlendirilen: 10+ repo
+  - Filtreyi geçen: **1 repo**
+- **Kurulan skill'ler:**
+  1. `mvanhorn/last30days-skill` (~63k ⭐) → .claude/skills/last30days-skill → pazarlama-buyume + skill-arastirma
+- **Elenenler:**
+  - `OneWave-AI/claude-skills` (~170-210 ⭐) — < 20k eşiği: ELEME
+  - `ComposioHQ/awesome-claude-skills` (~73-80k ⭐) — Kurated liste, install edilebilir skill değil
+- **Agent dosyaları güncellendi:** pazarlama-buyume.md, skill-arastirma.md (KURULU SKİLL'LER bölümü güncellendi)
+- **Telegram bildirimi:** ✅ gönderildi
+- **Sonraki araştırma tarihi:** 2026-12-19 (3 gün sonra, 05:00 UTC)
+
+---
+
 ## [2026-12-13] Araştırma #2 — Otomatik Rutin (3 günlük döngü)
 
 - **Tetikleyen:** Zamanlanmış görev (fillys-skill-arastirma rutini, 05:00 UTC)

@@ -250,4 +250,5 @@ Ayda bir:
 |---|---|---|
 | skill-creator (Anthropic resmi) | .claude/skills/anthropics-skills/skills/skill-creator | Yeni SKILL.md dosyası oluşturur — Filly's özel skill yazımı için |
 | superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi ve framework |
+| last30days-skill (mvanhorn) | .claude/skills/last30days-skill | Son 30 günün trend araştırması — skill ekosistemi yeniliklerini takip için |
 

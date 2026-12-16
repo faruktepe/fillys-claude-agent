@@ -235,4 +235,5 @@ CLAUDE.md'deki token ekonomisi protokolü senin için de geçerli. Özellikle ş
 |---|---|---|
 | web-artifacts-builder (Anthropic resmi) | .claude/skills/anthropics-skills/skills/web-artifacts-builder | Pazarlama landing page, web içerik yapısı |
 | superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi |
+| last30days-skill (mvanhorn) | .claude/skills/last30days-skill | Son 30 günün trendlerini Reddit/X/YouTube/web'den ajansal araştırma — rakip izleme, güncel kampanya fikirleri |
 

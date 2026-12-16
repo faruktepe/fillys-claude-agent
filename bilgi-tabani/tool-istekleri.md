@@ -237,6 +237,16 @@ Ajanlar şu formatı kullanır:
 - **Yol:** .claude/skills/anthropics-skills
 - **Ömer'in kararı:** OTOMATİK KURULDU — güvenlik filtresi geçti
 
+## [2026-12-16] pazarlama-buyume + skill-arastirma — mvanhorn/last30days-skill
+- **Durum:** KURULDU (2026-12-16)
+- **Kaynak:** https://github.com/mvanhorn/last30days-skill
+- **Yıldız:** ~63.000 ⭐ (güvenlik filtresini geçti: 20k+, aktif v3/v4, belgelenmiş)
+- **Son commit:** v3.0.0 Eylül 2026, v4 pipeline aktif
+- **Gerekçe:** Son 30 günün trendlerini Reddit, X, YouTube ve web'den tarayan ajansal araştırma motoru — rakip izleme ve güncel kampanya araştırması için ideal
+- **Kullanım senaryosu:** pazarlama-buyume → rakip marka kampanya takibi, TikTok/Instagram trend yakalama; skill-arastirma → yeni skill ekosistemi haberleri
+- **Yol:** .claude/skills/last30days-skill
+- **Ömer'in kararı:** OTOMATİK KURULDU — güvenlik filtresi geçti
+
 ### Güvenlik Filtresini GEÇEMEYEN Önceki BEKLEMEDE Skill'ler
 
 | Skill | Yıldız | Durum |
