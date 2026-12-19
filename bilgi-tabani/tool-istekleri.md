@@ -258,3 +258,19 @@ Ajanlar şu formatı kullanır:
 | seo-geo-claude-skills (aaron-he-zhu) | Bilinmiyor | ❌ Doğrulanamadı — ELEME |
 | claude-legal-skill (evolsb) | Bilinmiyor | ❌ Doğrulanamadı — ELEME |
 
+
+## [2026-12-19] pazarlama-buyume + finans-hukuk — alirezarezvani/claude-skills
+- **Durum:** KURULDU (2026-12-19)
+- **Kaynak:** https://github.com/alirezarezvani/claude-skills
+- **Yıldız:** ~31.400 ⭐ (filtre geçti); son sürüm v2.14.20 (2026-12-03); README belgeli
+- **Gerekçe:** 435 skill; pazarlama, finans, compliance alanları Filly's ajanlarına uygun
+- **Yol:** .claude/skills/alirezarezvani-claude-skills
+- **Ömer'in kararı:** OTOMATİK KURULDU — güvenlik filtresi geçti
+
+## [2026-12-19] Maestro + skill-arastirma — mattpocock/skills
+- **Durum:** KURULDU (2026-12-19)
+- **Kaynak:** https://github.com/mattpocock/skills
+- **Yıldız:** ~352.000 ⭐; son commit 2026-12-18
+- **Gerekçe:** Genel ajan/mühendislik iş akışı skill'leri; Filly's alanına doğrudan katkısı sınırlı (mühendislik ağırlıklı)
+- **Yol:** .claude/skills/mattpocock-skills
+- **Ömer'in kararı:** OTOMATİK KURULDU — güvenlik filtresi geçti

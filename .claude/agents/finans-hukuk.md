@@ -264,3 +264,4 @@ CLAUDE.md'deki protokol geçerli. Özel olarak:
 | pptx (Anthropic resmi) | .claude/skills/anthropics-skills/skills/pptx | PowerPoint üretir — yatırımcı sunumu |
 | superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi — görev planlaması, güvenli worktree |
 
+| claude-skills (alirezarezvani) | .claude/skills/alirezarezvani-claude-skills | 435 skill: pazarlama, finans, uyum (compliance), C-suite alanları (2026-12-19) |

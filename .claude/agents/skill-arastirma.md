@@ -252,3 +252,5 @@ Ayda bir:
 | superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi ve framework |
 | last30days-skill (mvanhorn) | .claude/skills/last30days-skill | Son 30 günün trend araştırması — skill ekosistemi yeniliklerini takip için |
 
+| mattpocock/skills | .claude/skills/mattpocock-skills | Mühendislik odaklı skill seti (2026-12-19) |
+| claude-skills (alirezarezvani) | .claude/skills/alirezarezvani-claude-skills | 435 skill, doğrulama raporu VERIFIED.md (2026-12-19) |

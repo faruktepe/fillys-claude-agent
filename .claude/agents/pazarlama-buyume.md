@@ -237,3 +237,4 @@ CLAUDE.md'deki token ekonomisi protokolü senin için de geçerli. Özellikle ş
 | superpowers (obra) | .claude/skills/superpowers | Ajansal çalışma metodolojisi |
 | last30days-skill (mvanhorn) | .claude/skills/last30days-skill | Son 30 günün trendlerini Reddit/X/YouTube/web'den ajansal araştırma — rakip izleme, güncel kampanya fikirleri |
 
+| claude-skills (alirezarezvani) | .claude/skills/alirezarezvani-claude-skills | 435 skill: pazarlama, finans, uyum (compliance), C-suite alanları (2026-12-19) |
