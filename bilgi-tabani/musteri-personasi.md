@@ -182,3 +182,10 @@ Başlangıç konuşmasında Ömer müşteri kitlesini şöyle tanımladı:
 **Platform trendi:** Instagram'da Nisan 2026'dan bu yana orijinal içerik algoritma avantajı alıyor (repurposed içerik ceza yiyor). TikTok'ta Aralık 2026 testi var ama büyük değişiklik yok. Kahve kreması + viral içecek tarifi (dirty soda, whipped Italian coffee) trendi TikTok/Instagram'da büyüyor.
 **Persona güncelleme:** Üretim değişikliği yok. "Evde kafe deneyimi" ve "zero-sugar + high-protein" segmenti ana persona ile örtüşüyor. [KANIT YÖNÜNDE] — global verilerle hipotez güçleniyor.
 **Filly's için fırsat:** "Kahve kreması + viral içecek tarifi" formatında özgün TikTok/Instagram içerikleri üret (dirty latte, whipped crema vb.). Türkiye'de D2C/e-ticaret kanalı hâlâ boş — büyük markalar raf oyununda, Filly's online'da öne geçebilir.
+
+---
+## [HAFTALIK GÜNCELLEME] 2026-12-21
+**Rakip hamlesi:** Sessiz hafta — Three Marks, Beanie, Pinch, Drinq için doğrulanabilir yeni hamle bulunamadı. Global: Oatly noel temalı "Update Milk" kampanyasını sürdürüyor (ABD OOH); Minor Figures, Liquid Death, Califia için Aralık 2026'ya dair yeni lansman/rebrand bulgusu yok.
+**Platform trendi:** Instagram'da Aralık için teyitli algoritma değişikliği yok (Nisan 2026 özgün içerik düzenlemesi geçerli). TikTok'ta "see more" seçeneği testte (7 Aralık), yaygınlaşma duyurulmadı. Creamer içeriklerinde cloud coffee/foam, dirty soda ve pistachio latte formatları öne çıkıyor.
+**Persona güncelleme:** Üretim değişikliği yok. Türkiye niş gıda lansmanı taramasında doğrudan rakip/persona etkisi yok (Mars M&M'S genişlemesi, endüstriyel yağ lansmanları).
+**Filly's için fırsat:** Kış/yılbaşı döneminde "evde kafe" temalı foam/pistachio latte tarifi Reels serisi (özgün içerik, algoritma avantajlı); Filly's aroma kremasını tarifin kahramanı yap.
