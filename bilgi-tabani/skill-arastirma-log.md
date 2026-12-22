@@ -95,3 +95,18 @@ Her araştırma döngüsünden sonra skill-arastirma ajani bu dosyayı güncelle
 - **Not:** alirezarezvani repo 52MB; .git klasörleri silindi. Kurulum öncesi içerik denetimi yapılmadı — Ömer incelemeli.
 - **Telegram bildirimi:** ❌ api.telegram.org ağ politikası tarafından engellendi (403); PushNotification kullanıldı
 - **Sonraki araştırma tarihi:** 2026-12-22 (05:00 UTC)
+
+
+---
+
+## [2026-12-22] Araştırma #5 — Otomatik Rutin (3 günlük döngü)
+
+- **Önceki araştırma:** 2026-12-19 (zamanında)
+- **Taranan kaynaklar:** github.com skill araması, haftalık yeni sürüm taraması, reddit/blog derlemeleri (doğrudan reddit sonucu yok), GitHub repo + commits sayfaları (WebFetch)
+- **Filtreyi geçen:** 2 repo
+  - `garrytan/gstack` (~145k⭐, MIT, son commit 2026-12-22, README belgeli) — mühendislik odaklı, Filly's alanına katkısı sınırlı
+  - `affaan-m/everything-claude-code` (~326k⭐, MIT, son commit 2026-12-21, README belgeli) — mühendislik/harness odaklı
+- **Elenenler:** `gsd-build/get-shit-done` (arşivlendi, README taşındı), OneWave-AI/claude-skills (<20k), awesome-list repoları
+- **Kurulan:** YOK — otomatik mod sınıflandırıcısı git clone adımını engelledi. Kurulum Ömer onayına bırakıldı.
+- **Agent dosyaları:** değişmedi
+- **Sonraki araştırma tarihi:** 2026-12-25 (05:00 UTC)

@@ -274,3 +274,15 @@ Ajanlar şu formatı kullanır:
 - **Gerekçe:** Genel ajan/mühendislik iş akışı skill'leri; Filly's alanına doğrudan katkısı sınırlı (mühendislik ağırlıklı)
 - **Yol:** .claude/skills/mattpocock-skills
 - **Ömer'in kararı:** OTOMATİK KURULDU — güvenlik filtresi geçti
+
+## [2026-12-22] Maestro — garrytan/gstack
+- **Durum:** BEKLEMEDE (filtre geçti, kurulum engellendi — Ömer onayı gerekli)
+- **Kaynak:** https://github.com/garrytan/gstack (~145k⭐, MIT, son commit 2026-12-22)
+- **Gerekçe:** Slash-command tabanlı iş akışı skill'leri; ağırlık mühendislik, Filly's'e katkısı sınırlı
+- **Ömer'in kararı:**
+
+## [2026-12-22] Maestro — affaan-m/everything-claude-code
+- **Durum:** BEKLEMEDE (filtre geçti, kurulum engellendi — Ömer onayı gerekli)
+- **Kaynak:** https://github.com/affaan-m/everything-claude-code (~326k⭐, MIT, son commit 2026-12-21)
+- **Gerekçe:** Ajan harness optimizasyonu (agents/skills/hooks); çok büyük repo, hook içerir — kurulum öncesi inceleme önerilir
+- **Ömer'in kararı:**
