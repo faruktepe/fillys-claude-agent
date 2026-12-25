@@ -110,3 +110,17 @@ Her araştırma döngüsünden sonra skill-arastirma ajani bu dosyayı güncelle
 - **Kurulan:** YOK — otomatik mod sınıflandırıcısı git clone adımını engelledi. Kurulum Ömer onayına bırakıldı.
 - **Agent dosyaları:** değişmedi
 - **Sonraki araştırma tarihi:** 2026-12-25 (05:00 UTC)
+
+
+---
+
+## [2026-12-25] Araştırma #6 — Otomatik Rutin (3 günlük döngü)
+
+- **Önceki araştırma:** 2026-12-22 (zamanında)
+- **Taranan kaynaklar:** web araması (yeni sürümler, trending skill repoları), GitHub repo sayfası (WebFetch)
+- **Filtreyi geçen (yeni):** 0
+- **Elenenler:** davila7/claude-code-templates (~35k⭐, MIT ama son commit tarihi doğrulanamadı → kesin kural gereği ELEME; ayrıca şablon/CLI koleksiyonu)
+- **Kurulan:** YOK
+- **Bekleyen (Ömer onayı):** garrytan/gstack, affaan-m/everything-claude-code (2026-12-22'den beri)
+- **Telegram bildirimi:** ❌ api.telegram.org ağ politikasıyla engelli (403); PushNotification kullanıldı
+- **Sonraki araştırma tarihi:** 2026-12-28 (05:00 UTC)
