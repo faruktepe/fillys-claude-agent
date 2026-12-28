@@ -211,3 +211,10 @@ Başlangıç konuşmasında Ömer müşteri kitlesini şöyle tanımladı:
 - **Tarif odaklı Reels/TikTok serisi:** Filly's aromalı kremasını kış temalı "Turkish latte", cold foam ve dirty soda tariflerinin kahramanı yap; özgün içerik üret.
 - **Sade içerik mesajını öne çıkar:** "Ne koyduğumuzu biliyoruz" çizgisinde kısa içerik listesi + şekersiz vurgusu; oat milk şüpheciliğine karşı güven kazandırır. (Metin/ton kararı marka-yaratici ajanına.)
 ---
+
+---
+## [HAFTALIK GÜNCELLEME] 2026-12-28
+**Rakip hamlesi:** Sessiz hafta — Three Marks, Beanie, Pinch, Drinq için doğrulanabilir yeni hamle bulunamadı. Global: Oatly, Minor Figures, Liquid Death, Califia için Aralık 2026'ya dair yeni lansman/rebrand teyit edilmedi (Liquid Death 2026 işbirlikleri yıl sonu derlemelerinde anıldı).
+**Platform trendi:** Instagram/TikTok'ta Aralık için teyitli algoritma değişikliği yok (Nisan 2026 özgün içerik düzenlemesi geçerli; TikTok "see more" testi yaygınlaşmadı). Creamer içeriklerinde dirty soda, cold foam (+%114,5 YoY, Spate) ve "creamy coffee" formatları sürüyor.
+**Persona güncelleme:** Üretim değişikliği yok. Türkiye niş gıda lansmanı taramasında doğrudan rakip/persona etkisi yok (Mars M&M'S, Ülker bar, B2B özel yağ lansmanları).
+**Filly's için fırsat:** Yılbaşı sonrası Ocak için "yeni yıl, yeni ritüel" temalı, aroma kremasının kahraman olduğu cold foam/dirty latte Reels serisi (özgün içerik). Metin/ton kararı marka-yaratici ajanında.
