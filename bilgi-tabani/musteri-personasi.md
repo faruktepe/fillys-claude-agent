@@ -218,3 +218,25 @@ Başlangıç konuşmasında Ömer müşteri kitlesini şöyle tanımladı:
 **Platform trendi:** Instagram/TikTok'ta Aralık için teyitli algoritma değişikliği yok (Nisan 2026 özgün içerik düzenlemesi geçerli; TikTok "see more" testi yaygınlaşmadı). Creamer içeriklerinde dirty soda, cold foam (+%114,5 YoY, Spate) ve "creamy coffee" formatları sürüyor.
 **Persona güncelleme:** Üretim değişikliği yok. Türkiye niş gıda lansmanı taramasında doğrudan rakip/persona etkisi yok (Mars M&M'S, Ülker bar, B2B özel yağ lansmanları).
 **Filly's için fırsat:** Yılbaşı sonrası Ocak için "yeni yıl, yeni ritüel" temalı, aroma kremasının kahraman olduğu cold foam/dirty latte Reels serisi (özgün içerik). Metin/ton kararı marka-yaratici ajanında.
+
+---
+## HAFTALIK-GUNCELLEME — 2026-12-28
+
+### Rakip Hareketleri
+- **Oatly:** 2026 boyunca iklim odaklı kampanyalar sürdü ("89% Projesi" karton, ABD gazetelerinde "Big Dairy" ilanı, ürünlerde iklim ayak izi etiketi), Amsterdam'da "Bike Thru" kafe, Nespresso ile ikinci evde iced-coffee işbirliği ve İngiltere'de 20.000+ ücretsiz kahve dağıtımı. Barista serisinde cold foam ve yeni aromalar (popcorn, matcha) öne çıkıyor.
+- **Minor Figures:** Ocak 2026'da hazır içime Oat Latte serisi, Mayıs 2026'da UberMilk onaylı 2×5L barista bag-in-box (otomatik kahve makineleri/HoReCa odağı), Barista Oat Organic Lite'ın yeniden çıkışı planlanıyor.
+- **Three (Türkiye) ve Beanie (Türkiye):** Yeni gelişme bulunamadı (arama sonuçları ilgisiz; marka adı/yazımı doğrulanmalı).
+- **Türkiye oat creamer:** 2026'da Türkiye'ye özgü yeni oat milk creamer lansmanı bulunamadı; pazar boşluğu sürüyor. Küresel örnek: Planet Oat Zero Sugar Oatmilk Creamer (Mart 2026, ABD).
+- **Barista pazarında sinyal:** Blue Bottle Ekim 2026'da varsayılan sütü tekrar tam yağlı süte çevirdi; oat "otomatik varsayılan" konumunu kaybediyor, süt-bitki karışımları yükseliyor. Büyüme kahve-yanı (barista/creamer) segmentinde.
+
+### Trend Gözlemleri
+- **Cold foam ve creamer bazlı içecekler:** Cold foam ilgisi yıllık ~%115 arttı (Spate); dirty soda ve "creamy coffee" formatları sürüyor. Aromalı kremalar pazarın %61'i (Spins, Eylül 2026).
+- **Görünürlük satışa dönmüyor:** Bitkisel süt TikTok ilgisi %99,4 arttı ancak satışlar %1,8 düştü (NielsenIQ); "oat milk dolandırıcılık" tarzı içerikler yüz binlerce izleniyor.
+- **Sadelik beklentisi:** Bitkisel sütlerin %81'i 11+ içerik taşıyor, süt ürünlerinin %88'i 5'ten az; "az içerik + protein" 2026 teması.
+- **Türkiye:** Kişi başı kahve tüketimi 2026'da 2,2-2,5 kg bekleniyor, en hızlı büyüme evde tüketimde; "Turkish latte" (tahin aromalı) sosyal medyada gündemde. Kahve kremasına özel Türkiye trend raporu bulunamadı (Akakçe'de Coffee Mate en popüler marka).
+- **Viral içecek formatları:** Muzlu süt latte, protein kahve, yoğurtlu kahve gibi "evde kafe" içerikleri TikTok'ta dolaşımda.
+
+### Önerilen Aksiyon
+- **Ocak tarif serisi:** Filly's aromalı şekersiz kremayı "Turkish latte" ve cold foam/dirty latte tariflerinin kahramanı yapan kısa Reels/TikTok serisi planla (özgün içerik; metin/ton kararı marka-yaratici ajanında). 🟢 YEŞİL
+- **Kısa içerik şeffaflığı:** Oat şüpheciliğine karşı "ne koyduk, ne koymadık" tek kartlık içerik listesi içeriği hazırlat (marka-yaratici brief'i). Ayrıca HoReCa için Minor Figures bag-in-box hamlesine karşı kapsül formatının pratik avantajını satis-dagitim ajanıyla değerlendir. 🟢 YEŞİL
+---
