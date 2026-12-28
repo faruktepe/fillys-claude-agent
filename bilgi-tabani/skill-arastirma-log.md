@@ -124,3 +124,15 @@ Her araştırma döngüsünden sonra skill-arastirma ajani bu dosyayı güncelle
 - **Bekleyen (Ömer onayı):** garrytan/gstack, affaan-m/everything-claude-code (2026-12-22'den beri)
 - **Telegram bildirimi:** ❌ api.telegram.org ağ politikasıyla engelli (403); PushNotification kullanıldı
 - **Sonraki araştırma tarihi:** 2026-12-28 (05:00 UTC)
+
+
+---
+
+## [2026-12-28] Araştırma #7 — Otomatik Rutin (3 günlük döngü)
+
+- **Önceki araştırma:** 2026-12-25 (zamanında)
+- **Taranan kaynaklar:** web araması (trending/yeni skill repoları, 20k+ yıldız), GitHub repo + commits sayfaları (WebFetch)
+- **Filtreyi geçen (yeni):** 2 — coreyhaines31/marketingskills (~68.9k⭐, commit 2026-12-22), JuliusBrussee/caveman (~129k⭐, commit 2026-12-23)
+- **Kurulan:** YOK — git clone otomatik mod sınıflandırıcısı tarafından engellendi. Ömer onayı bekliyor (gstack ve everything-claude-code ile birlikte 4 bekleyen).
+- **Telegram bildirimi:** Gönderilmedi (api.telegram.org önceki çalışmalarda engelli; PushNotification kullanıldı)
+- **Sonraki araştırma tarihi:** 2026-12-31 (05:00 UTC)

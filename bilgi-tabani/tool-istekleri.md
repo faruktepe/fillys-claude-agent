@@ -286,3 +286,15 @@ Ajanlar şu formatı kullanır:
 - **Kaynak:** https://github.com/affaan-m/everything-claude-code (~326k⭐, MIT, son commit 2026-12-21)
 - **Gerekçe:** Ajan harness optimizasyonu (agents/skills/hooks); çok büyük repo, hook içerir — kurulum öncesi inceleme önerilir
 - **Ömer'in kararı:**
+
+## [2026-12-28] pazarlama-buyume — coreyhaines31/marketingskills
+- **Durum:** BEKLEMEDE (filtre geçti, kurulum otomatik mod tarafından engellendi — Ömer onayı gerekli)
+- **Kaynak:** https://github.com/coreyhaines31/marketingskills (~68.9k⭐, MIT, son commit 2026-12-22, README belgeli)
+- **Gerekçe:** CRO, copywriting, SEO, analytics, growth skill'leri — Filly's pazarlama ajanına doğrudan uygun
+- **Ömer'in kararı:**
+
+## [2026-12-28] Maestro — JuliusBrussee/caveman
+- **Durum:** BEKLEMEDE (filtre geçti, kurulum engellendi — Ömer onayı gerekli)
+- **Kaynak:** https://github.com/JuliusBrussee/caveman (~129k⭐, Apache-2.0/MIT, son commit 2026-12-23)
+- **Gerekçe:** Çıktı token'ını azaltır (iddia: ~%65, doğrulanmadı) — token ekonomisi protokolüne uygun. README'de mimari/kaynak bölümü kısmi.
+- **Ömer'in kararı:**
