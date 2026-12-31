@@ -136,3 +136,16 @@ Her araştırma döngüsünden sonra skill-arastirma ajani bu dosyayı güncelle
 - **Kurulan:** YOK — git clone otomatik mod sınıflandırıcısı tarafından engellendi. Ömer onayı bekliyor (gstack ve everything-claude-code ile birlikte 4 bekleyen).
 - **Telegram bildirimi:** Gönderilmedi (api.telegram.org önceki çalışmalarda engelli; PushNotification kullanıldı)
 - **Sonraki araştırma tarihi:** 2026-12-31 (05:00 UTC)
+
+
+---
+
+## [2026-12-31] Araştırma #8 — Otomatik Rutin (3 günlük döngü)
+
+- **Önceki araştırma:** 2026-12-28 (zamanında)
+- **Taranan kaynaklar:** 2 web araması (trending/yeni skill repoları). Arama indeksi eski (en yeni sonuçlar ~Eylül 2026); Aralık 2026'ya ait yeni repo çıkmadı.
+- **Filtreyi geçen (yeni):** 0
+- **Kurulan:** YOK
+- **Bekleyen (Ömer onayı):** garrytan/gstack, affaan-m/everything-claude-code, coreyhaines31/marketingskills, JuliusBrussee/caveman (4 adet)
+- **Telegram bildirimi:** Atlanmadı/gönderilmedi (api.telegram.org önceki çalışmalarda engelli); PushNotification kullanıldı
+- **Sonraki araştırma tarihi:** 2027-01-03 (05:00 UTC)
