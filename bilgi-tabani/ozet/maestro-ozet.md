@@ -1,7 +1,7 @@
 # FILLY'S — MAESTRO ÖZET
 
 > **Sahip:** Maestro (şef ajan)
-> **Son güncelleme:** 2026-12-31
+> **Son güncelleme:** 2027-01-01
 
 ---
 
